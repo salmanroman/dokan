@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokan – Cart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">DOKAN</a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-right">
+            <span>Cart: <span id="cart-count">0</span> items</span>
+            <a href="login.html" class="btn-small" id="auth-btn">Sign in</a>
+        </div>
+    </div>
+</header>
+
+
+
+<!-- ========== CART CONTENT ========== -->
+<section class="section">
+    <div class="container">
+
+        <!-- page title -->
+        <div class="cart-header">
+            <h2>Your cart</h2>
+            <p class="cart-subtitle">
+                Review the items in your basket before you proceed to checkout.
+            </p>
+        </div>
+
+        <!-- two-column layout: table + summary -->
+        <div class="cart-layout">
+
+            <!-- LEFT: items table -->
+            <div class="cart-panel">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Price (৳)</th>
+                            <th>Quantity</th>
+                            <th>Subtotal (৳)</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-body">
+                        <!-- rows are injected by script.js -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- RIGHT: order summary -->
+            <aside class="cart-summary">
+                <h3>Order summary</h3>
+
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">৳ 0</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Delivery</span>
+                    <span id="cart-delivery">৳ 0</span>
+                </div>
+                <div class="cart-summary-row cart-summary-total">
+                    <span>Total</span>
+                    <span id="cart-total">৳ 0</span>
+                </div>
+
+                <button class="btn-fill btn-wide cart-checkout-btn">
+                    Proceed to checkout
+                </button>
+
+                <p class="cart-note">
+                    You can choose payment method and delivery details on the next step.
+                </p>
+
+                <a href="shop.html" class="cart-back-link">← Continue shopping</a>
+            </aside>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ========== FOOTER ========== -->
+<footer>
+    © 2025 Dokan Online Shop. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

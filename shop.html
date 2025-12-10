@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokan – Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">DOKAN</a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-right">
+            <span>Cart: <span id="cart-count">0</span> items</span>
+            <a href="login.html" class="btn-small" id="auth-btn">Sign in</a>
+        </div>
+    </div>
+</header>
+
+
+
+<!-- ================= SHOP SECTION ================= -->
+<section class="section shop-section">
+    <div class="container">
+
+        <div class="shop-header">
+            <h2 class="section-title">All Products</h2>
+            <p class="section-subtitle">
+                Browse all items, filter by category and search inside the list.
+            </p>
+        </div>
+
+        <!-- FILTER + SEARCH -->
+        <div class="shop-controls">
+            <div class="filter-buttons">
+                <button class="filter-btn" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="grocery">Grocery</button>
+                <button class="filter-btn" data-filter="personal">Personal care</button>
+                <button class="filter-btn" data-filter="electronics">Electronics</button>
+                <button class="filter-btn" data-filter="toys">Toys</button>
+                <button class="filter-btn" data-filter="home">Home & fashion</button>
+                <button class="filter-btn" data-filter="beverage">Beverage</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="search-input" class="search-input" placeholder="Search products...">
+            </div>
+        </div>
+
+
+
+        <!-- ================= PRODUCT LIST ================= -->
+        <div class="card-grid">
+
+            <!-- ========= GROCERY ========= -->
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/prod-rice-nazirshail.jpg" alt="Nazirshail rice" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Nazirshail Rice 5kg</div>
+                    <div class="price">৳ 550</div>
+                    <p class="card-text">Premium quality Nazirshail rice for daily cooking.</p>
+                    <div class="card-actions">
+                        <a href="product.html" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/prod-rice-miniket.jpg" alt="Miniket rice" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Miniket Rice 5kg</div>
+                    <div class="price">৳ 580</div>
+                    <p class="card-text">Fine grain Miniket rice, ideal for pulao and biryani.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/prod-oil-sunflower.jpg" alt="Sunflower oil" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Sunflower Oil 1L</div>
+                    <div class="price">৳ 260</div>
+                    <p class="card-text">Light and healthy sunflower oil for everyday cooking.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Beverage</div>
+                <img src="images/prod-mojo-250.webp" alt="Mojo 250ml" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Mojo Soft Drink 250ml</div>
+                    <div class="price">৳ 20</div>
+                    <p class="card-text">250ml refreshing cola drink.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Beverage</div>
+                <img src="images/prod-mojo-500.jpg" alt="Mojo 500ml" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Mojo Soft Drink 500ml</div>
+                    <div class="price">৳ 35</div>
+                    <p class="card-text">500ml soft drink bottle.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Snacks</div>
+                <img src="images/prod-chips-family.jpg" alt="Potato chips" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Lays Classic Chips Family Pack</div>
+                    <div class="price">৳ 120</div>
+                    <p class="card-text">Crispy salted chips family-size pack.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ========= PERSONAL CARE ========= -->
+            <article class="card product-card">
+                <div class="badge">Personal</div>
+                <img src="images/prod-toothpaste.jpg" alt="Toothpaste" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Pepsodent Toothpaste 150g</div>
+                    <div class="price">৳ 130</div>
+                    <p class="card-text">Protects teeth from cavities and keeps breath fresh.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Personal</div>
+                <img src="images/prod-shampoo-antidandruff.jpg" alt="Anti-dandruff shampoo" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Anti-Dandruff Shampoo 400ml</div>
+                    <div class="price">৳ 420</div>
+                    <p class="card-text">Keeps hair clean, fresh and dandruff-free.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ========= ELECTRONICS ========= -->
+            <article class="card product-card">
+                <div class="badge">Electronics</div>
+                <img src="images/prod-earbuds.jpg" alt="Wireless earbuds" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Wireless Earbuds</div>
+                    <div class="price">৳ 1850</div>
+                    <p class="card-text">Bluetooth earbuds with clear sound quality.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Electronics</div>
+                <img src="images/prod-powerbank.jpg" alt="Power bank" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Power Bank 10000mAh</div>
+                    <div class="price">৳ 1650</div>
+                    <p class="card-text">Portable power bank for fast charging.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ========= TOYS ========= -->
+            <article class="card product-card">
+                <div class="badge">Toys</div>
+                <img src="images/prod-toy-cars.jpg" alt="Toy car set" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Mini Toy Car </div>
+                    <div class="price">৳ 390</div>
+                    <p class="card-text">Colourful toy cars for kids aged 3+.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Toys</div>
+                <img src="images/prod-teddy.jpg" alt="Soft teddy bear" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Soft Teddy Bear</div>
+                    <div class="price">৳ 520</div>
+                    <p class="card-text">Soft plush teddy bear for children.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ========= HOME & FASHION ========= -->
+            <article class="card product-card">
+                <div class="badge">Home</div>
+                <img src="images/shirt.webp" alt="Men's t-shirt" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Men's Cotton T-Shirt (M)</div>
+                    <div class="price">৳ 450</div>
+                    <p class="card-text">Soft round-neck cotton t-shirt.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Home</div>
+                <img src="images/bed-sheets.jpg" alt="Bedsheet double" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Bedsheet Double (3 pcs)</div>
+                    <div class="price">৳ 1450</div>
+                    <p class="card-text">High-quality cotton bedsheet with two pillow covers.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ========= NEW PRODUCTS ========= -->
+            <article class="card product-card">
+                <div class="badge">Beverage</div>
+                <img src="images/water-500ml.webp" alt="Sparkling Water" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Mineral Water 500ml</div>
+                    <div class="price">৳ 20</div>
+                    <p class="card-text">Lightly carbonated mineral water to refresh and hydrate.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/green-tea.jpg" alt="Green Tea" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Green Tea 100g</div>
+                    <div class="price">৳ 220</div>
+                    <p class="card-text">Refreshing green tea leaves for daily brewing.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Snacks</div>
+                <img src="images/biscuit.webp" alt="Chocolate Biscuits" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Chocolate Biscuits Pack</div>
+                    <div class="price">৳ 95</div>
+                    <p class="card-text">Crunchy chocolate-covered biscuits.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Personal</div>
+                <img src="images/samiitizer.webp" alt="Hand Sanitizer" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Hand Sanitizer 250ml</div>
+                    <div class="price">৳ 150</div>
+                    <p class="card-text">Alcohol-based hand sanitizer kills 99.9% germs.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Electronics</div>
+                <img src="images/mouse.png"alt="Wireless Mouse" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Wireless Mouse</div>
+                    <div class="price">৳ 650</div>
+                    <p class="card-text">Ergonomic wireless mouse with long battery life.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Toys</div>
+                <img src="images/puzzle.jpg" alt="Kids Puzzle Game" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Kids Puzzle Game</div>
+                    <div class="price">৳ 340</div>
+                    <p class="card-text">Educational puzzle to develop problem-solving skills.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Home</div>
+                <img src="images/scarf.avif" alt="Women Cotton Scarf" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Women Cotton Scarf</div>
+                    <div class="price">৳ 380</div>
+                    <p class="card-text">Lightweight cotton scarf with vibrant prints.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ========= BASIC ESSENTIALS ========= -->
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/suger.webp" alt="Refined White Sugar 2kg" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Refined White Sugar 2kg</div>
+                    <div class="price">৳ 160</div>
+                    <p class="card-text">Pure refined white sugar for cooking and baking.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/salt.webp"alt="Table Salt 1kg" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Table Salt 1kg</div>
+                    <div class="price">৳ 40</div>
+                    <p class="card-text">Fine iodized salt for everyday use.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/milk.jpg" alt="Fresh Milk 1L" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Fresh Milk 1L</div>
+                    <div class="price">৳ 90</div>
+                    <p class="card-text">Pure fresh milk, pasteurized.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Snacks</div>
+                <img src="images/bread.webp" alt="Brown Bread Loaf" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Brown Bread Loaf</div>
+                    <div class="price">৳ 55</div>
+                    <p class="card-text">Whole wheat brown bread loaf.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/eggs.jpg" alt="Eggs 12pcs" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Eggs 12pcs</div>
+                    <div class="price">৳ 150</div>
+                    <p class="card-text">Farm fresh eggs - pack of 12.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/oil.jpg" alt="Vegetable Oil 2L" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Vegetable Oil 2L</div>
+                    <div class="price">৳ 480</div>
+                    <p class="card-text">Refined vegetable oil for cooking.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/daal.webp" alt="Red Lentil (Masoor) 1kg" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Red Lentil (Masoor) 1kg</div>
+                    <div class="price">৳ 220</div>
+                    <p class="card-text">High-quality red lentil for dal preparations.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/onion.webp" alt="Onion 1kg" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Onion 1kg</div>
+                    <div class="price">৳ 60</div>
+                    <p class="card-text">Fresh onions per kilogram.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/potato.jpg" alt="Potato 1kg" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Potato 1kg</div>
+                    <div class="price">৳ 65</div>
+                    <p class="card-text">Quality potatoes per kilogram.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <div class="badge">Grocery</div>
+                <img src="images/chicken.webp" alt="Frozen Chicken 1kg" class="card-img">
+                <div class="card-body">
+                    <div class="card-title">Frozen Chicken 1kg</div>
+                    <div class="price">৳ 300</div>
+                    <p class="card-text">Frozen whole chicken pieces 1kg.</p>
+                    <div class="card-actions">
+                        <a href="#" class="btn-outline">View details</a>
+                        <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<!-- ================= SITE INFO (NEW) ================= -->
+<section class="site-info">
+    <div class="container info-inner">
+        <div class="info-col info-about">
+            <div class="info-logo">DOKAN</div>
+            <p>
+                Dokan is your friendly neighbourhood online shop offering
+                authentic groceries and everyday essentials. We focus on
+                quality products, fast deliveries and simple returns.
+            </p>
+        </div>
+
+        <div class="info-col info-contact">
+            <h4>Quick Contact</h4>
+            <ul class="contact-list">
+                <li>House 23, road 2, block c, kaderabad housing, mohammadpur, Dhaka</li>
+                <li>Email: info@dokan.gmail.com</li>
+                <li>Phone: 01647468833</li>
+                <li>Mobile: 0133370433</li>
+            </ul>
+        </div>
+
+        <div class="info-col info-links">
+            <h4>Information</h4>
+            <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                <li><a href="refunds.html">Return &amp; Refunds</a></li>
+            </ul>
+
+            <div class="social-icons">
+                <a href="#" aria-label="facebook" class="social">f</a>
+                <a href="#" aria-label="youtube" class="social">▶</a>
+                <a href="#" aria-label="instagram" class="social">◎</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Dokan Online Shop. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

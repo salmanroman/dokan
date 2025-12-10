@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Dokan – My Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">DOKAN</a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-right">
+            <span id="profile-user"></span>
+            <a class="btn-small" id="auth-btn">Sign in</a>
+        </div>
+    </div>
+</header>
+
+<section class="section">
+    <div class="container">
+        <h2>My profile</h2>
+        <div id="profile-info" class="form-card"></div>
+
+        <h2 style="margin-top:40px;">Order history</h2>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Total</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="order-history-body">
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer>© 2025 Dokan Online Shop.</footer>
+<script src="script.js"></script>
+</body>
+</html>

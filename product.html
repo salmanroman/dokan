@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokan – Product</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">DOKAN</a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-right">
+            <span>Cart: <span id="cart-count">0</span> items</span>
+            <a href="login.html" class="btn-small" id="auth-btn">Sign in</a>
+        </div>
+    </div>
+</header>
+
+
+
+<section class="section">
+    <div class="container product-layout">
+        <div class="card">
+            <div class="badge">Grocery</div>
+            <h1 class="card-title">Nazirshail Rice 5kg</h1>
+            <p class="price">৳ 550</p>
+            <p class="card-text">
+                Premium quality Nazirshail rice suitable for everyday Bangladeshi meals.
+            </p>
+        </div>
+
+        <div class="product-info">
+            <h1>Product details</h1>
+            <p class="product-description">
+                Cleaned and well-packed Nazirshail rice from trusted suppliers. Store in a cool,
+                dry place. Ideal for family cooking, pulao and biryani.
+            </p>
+            <ul class="product-description">
+                <li>Weight: <span id="prod-weight">-</span></li>
+                <li>Origin: <span id="prod-origin">-</span></li>
+                <li>Category: <span id="prod-category">-</span></li>
+            </ul>
+
+            <div style="margin-top: 15px;">
+                <a href="#" class="btn-fill btn-add-cart">Add to cart</a>
+                <a href="shop.html" class="btn-outline">Back to shop</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SUGGESTED PRODUCTS ================= -->
+<section class="section">
+    <div class="container">
+        <h3 class="section-title">You May Like Also</h3>
+        <div id="suggestions" class="card-grid suggestions-grid">
+            <!-- suggestion cards injected by script.js -->
+        </div>
+    </div>
+</section>
+
+<!-- ================= SITE INFO (NEW) ================= -->
+<section class="site-info">
+    <div class="container info-inner">
+        <div class="info-col info-about">
+            <div class="info-logo">DOKAN</div>
+            <p>
+                Dokan is your friendly neighbourhood online shop offering
+                authentic groceries and everyday essentials. We focus on
+                quality products, fast deliveries and simple returns.
+            </p>
+        </div>
+
+        <div class="info-col info-contact">
+            <h4>Quick Contact</h4>
+            <ul class="contact-list">
+                <li>House 23, road 2, block c, kaderabad housing, mohammadpur, Dhaka</li>
+                <li>Email: info@dokan.gmail.com</li>
+                <li>Phone: 01647468833</li>
+                <li>Mobile: 0133370433</li>
+            </ul>
+        </div>
+
+        <div class="info-col info-links">
+            <h4>Information</h4>
+            <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                <li><a href="refunds.html">Return &amp; Refunds</a></li>
+            </ul>
+
+            <div class="social-icons">
+                <a href="#" aria-label="facebook" class="social">f</a>
+                <a href="#" aria-label="youtube" class="social">▶</a>
+                <a href="#" aria-label="instagram" class="social">◎</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Dokan Online Shop. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

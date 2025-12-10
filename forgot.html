@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokan – Forgot Password</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">DOKAN</div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="login.html" class="btn-small" id="auth-btn">Sign in</a>
+        </div>
+    </div>
+</header>
+
+<section class="section">
+    <div class="container">
+        <div class="form-card">
+            <h1>Reset password</h1>
+
+            <form id="forgot-form">
+                <div class="form-group">
+                    <label>Email or phone</label>
+                    <input type="text" id="forgot-identifier" required>
+                </div>
+
+                <button type="submit" class="btn-fill btn-wide">Send reset link</button>
+
+                <p id="forgot-msg" class="form-help" style="color:#16a34a;margin-top:8px;display:none;">
+                    A reset link has been sent (demo).
+                </p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer>© 2025 Dokan Online Shop.</footer>
+<script src="script.js"></script>
+</body>
+</html>
